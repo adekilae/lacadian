@@ -8,7 +8,7 @@
    "built": true,
    "months": true,
    "periods": [],
-   "updated": "2026-12-20"
+   "updated": "2026-12-21"
   },
   {
    "key": "soil",
@@ -18,7 +18,7 @@
    "built": true,
    "months": true,
    "periods": [],
-   "updated": "2026-12-14"
+   "updated": "2026-12-21"
   },
   {
    "key": "dryspell",
@@ -28,7 +28,7 @@
    "built": true,
    "months": false,
    "periods": [],
-   "updated": "2026-12-20"
+   "updated": "2026-12-21"
   },
   {
    "key": "airtemp",
@@ -38,7 +38,7 @@
    "built": true,
    "months": true,
    "periods": [],
-   "updated": "2026-12-20"
+   "updated": "2026-12-21"
   },
   {
    "key": "et0",
@@ -48,7 +48,7 @@
    "built": true,
    "months": true,
    "periods": [],
-   "updated": "2026-12-20"
+   "updated": "2026-12-21"
   },
   {
    "key": "soilsurf",
@@ -58,7 +58,7 @@
    "built": true,
    "months": true,
    "periods": [],
-   "updated": "2026-12-14"
+   "updated": "2026-12-21"
   },
   {
    "key": "soildef",
@@ -68,7 +68,7 @@
    "built": true,
    "months": true,
    "periods": [],
-   "updated": "2026-12-14"
+   "updated": "2026-12-21"
   },
   {
    "key": "soilgap",
@@ -78,7 +78,7 @@
    "built": true,
    "months": true,
    "periods": [],
-   "updated": "2026-12-14"
+   "updated": "2026-12-21"
   },
   {
    "key": "usdm",
@@ -150,7 +150,7 @@
     "2022-01",
     "2021-12"
    ],
-   "updated": "2026-12-20"
+   "updated": "2026-12-21"
   },
   {
    "key": "usdm_onset",
@@ -222,7 +222,7 @@
     "2022-01",
     "2021-12"
    ],
-   "updated": "2026-12-20"
+   "updated": "2026-12-21"
   },
   {
    "key": "cropland",
@@ -543,7 +543,7 @@
    "built": true,
    "months": false,
    "periods": [],
-   "updated": "2026-12-20"
+   "updated": "2026-12-21"
   },
   {
    "key": "landcover",
